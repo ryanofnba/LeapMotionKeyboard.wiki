@@ -1,3 +1,10 @@
+<strong>Background:</strong>
+Leap Motion is a device that tracks hand movements and convert them into inputs to a computer. It is a sensor bar that is connected to a computer and the user waves their hands or fingers above it to signal different commands based on the application.
+
+
+
+
+
 | Date  | Detail  |
 |---|---|
 | Week 3  | Familiarize with the Leap Motion technology  |
