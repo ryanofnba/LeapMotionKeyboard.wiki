@@ -2,11 +2,11 @@
 This project is building on top the of [LeapMotion SDK](https://developer.leapmotion.com) in Java. This application is built using the MVC framework where modules are separated in to Models, Views and Controller. The main Model in this project is the AppState class. The main Controller is MainListener. The View is the GUI.
 ## Classes
 ### AppState.java
-    * Contains:
-        * finger positions
-        * current key
-        * current word
-        * current sentence 
+* Contains:
+    * finger positions
+    * current key
+    * current word
+    * current sentence 
 ```java
 public class leap_keyboard.AppState extends java.util.Observable {
   public leap_keyboard.AppState();
@@ -23,9 +23,9 @@ public class leap_keyboard.AppState extends java.util.Observable {
 }
 ```
 ### MainListener.java
-    * Listens to inputs from the SDK
-    * Updates the state
-    * Determine whether the cursor is on a certain key
+* Listens to inputs from the SDK
+* Updates the state
+* Determine whether the cursor is on a certain key
 ```java
 class leap_keyboard.MainListener extends com.leapmotion.leap.Listener {
   leap_keyboard.MainListener();
@@ -42,8 +42,8 @@ class leap_keyboard.MainListener extends com.leapmotion.leap.Listener {
 }
 ```
 ### CircleLayout.java
-    * Layout Manager for the keys to be displayed on the GUI
-    * Used by the GUI
+* Layout Manager for the keys to be displayed on the GUI
+* Used by the GUI
 ```java
 class leap_keyboard.CircleLayout implements java.awt.LayoutManager {
   java.util.ArrayList components;
@@ -59,9 +59,9 @@ class leap_keyboard.CircleLayout implements java.awt.LayoutManager {
 }
 ```
 ### GUI.java
-    * Draws the display
-    * Gets updated by the model via Observer-Observerable pattern
-    * Draws the cursor on the screen
+* Draws the display
+* Gets updated by the model via Observer-Observerable pattern
+* Draws the cursor on the screen
 ```java
 public class leap_keyboard.GUI implements java.util.Observer {
   public static final int kWidth;
@@ -75,7 +75,7 @@ public class leap_keyboard.GUI implements java.util.Observer {
 }
 ```
 ### Key.java
-    * Represents a single key or character displayed on the GUI
+* Represents a single key or character displayed on the GUI
 ```java
 public class leap_keyboard.Key extends javax.swing.JPanel {
   public leap_keyboard.Key(java.lang.String);
@@ -83,7 +83,7 @@ public class leap_keyboard.Key extends javax.swing.JPanel {
 }
 ```
 ### KeyBoardPanel.java
-    * Represents the panel that holds the keyboard
+* Represents the panel that holds the keyboard
 ```java
 class leap_keyboard.KeyBoardPanel extends javax.swing.JComponent {
   int xPos;
@@ -93,8 +93,8 @@ class leap_keyboard.KeyBoardPanel extends javax.swing.JComponent {
 }
 ```
 ### Main.java
-    * Main program
-    * redirects input to the Controller(MainListener.java)
+* Main program
+* redirects input to the Controller(MainListener.java)
 ```java
 public class leap_keyboard.Main {
   public leap_keyboard.Main();
