@@ -1,7 +1,7 @@
 # Implementation
 This project is building on top the of [LeapMotion SDK](https://developer.leapmotion.com) in Java. This application is built using the MVC framework where modules are separated in to Models, Views and Controller. The main Model in this project is the AppState class. The main Controller is MainListener. The View is the GUI.
 ## Classes
-* AppState.java
+### AppState.java
     * Contains:
         * finger positions
         * current key
@@ -22,7 +22,7 @@ public class leap_keyboard.AppState extends java.util.Observable {
   public void updatedCurrentCharacter(char);
 }
 ```
-* MainListener.java
+### MainListener.java
     * Listens to inputs from the SDK
     * Updates the state
     * Determine whether the cursor is on a certain key
@@ -41,7 +41,7 @@ class leap_keyboard.MainListener extends com.leapmotion.leap.Listener {
   static leap_keyboard.AppState access$0(leap_keyboard.MainListener);
 }
 ```
-* CircleLayout.java
+### CircleLayout.java
     * Layout Manager for the keys to be displayed on the GUI
     * Used by the GUI
 ```java
@@ -58,7 +58,7 @@ class leap_keyboard.CircleLayout implements java.awt.LayoutManager {
   public java.lang.String toString();
 }
 ```
-* GUI.java
+### GUI.java
     * Draws the display
     * Gets updated by the model via Observer-Observerable pattern
     * Draws the cursor on the screen
@@ -74,7 +74,7 @@ public class leap_keyboard.GUI implements java.util.Observer {
   public char getKey(int);
 }
 ```
-* Key.java
+### Key.java
     * Represents a single key or character displayed on the GUI
 ```java
 public class leap_keyboard.Key extends javax.swing.JPanel {
@@ -82,7 +82,7 @@ public class leap_keyboard.Key extends javax.swing.JPanel {
   public java.lang.String toString();
 }
 ```
-* KeyBoardPanel.java
+### KeyBoardPanel.java
     * Represents the panel that holds the keyboard
 ```java
 class leap_keyboard.KeyBoardPanel extends javax.swing.JComponent {
@@ -92,7 +92,7 @@ class leap_keyboard.KeyBoardPanel extends javax.swing.JComponent {
   public void paintComponent(java.awt.Graphics);
 }
 ```
-* Main.java
+### Main.java
     * Main program
     * redirects input to the Controller(MainListener.java)
 ```java
