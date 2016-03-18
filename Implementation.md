@@ -7,7 +7,7 @@ This project is building on top the of [LeapMotion SDK](https://developer.leapmo
         * current key
         * current word
         * current sentence 
-
+```java
     public class leap_keyboard.AppState extends java.util.Observable {
       public leap_keyboard.AppState();
       public int getFingerX();
@@ -21,6 +21,6 @@ This project is building on top the of [LeapMotion SDK](https://developer.leapmo
       public java.lang.String getCurSentence();
       public void updatedCurrentCharacter(char);
     }
-
+```
 * MainListener.java
     * 
