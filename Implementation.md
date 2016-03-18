@@ -23,4 +23,20 @@ This project is building on top the of [LeapMotion SDK](https://developer.leapmo
     }
 ```
 * MainListener.java
-    * 
+    * Listens to inputs from the SDK
+    * Updates the state
+```java
+class leap_keyboard.MainListener extends com.leapmotion.leap.Listener {
+  leap_keyboard.MainListener();
+  public void onInit(com.leapmotion.leap.Controller);
+  public void onConnect(com.leapmotion.leap.Controller);
+  public void onFrame(com.leapmotion.leap.Controller);
+  public void onDisconnect(com.leapmotion.leap.Controller);
+  public void onExit(com.leapmotion.leap.Controller);
+  public long map(long, long, long, long, long);
+  public void setKeys(java.awt.Point[]);
+  public java.lang.Character matchKeyPos();
+  public boolean withinRange(java.awt.Point, java.awt.Point, int);
+  static leap_keyboard.AppState access$0(leap_keyboard.MainListener);
+}
+```
