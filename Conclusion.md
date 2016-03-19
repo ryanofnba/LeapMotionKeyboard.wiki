@@ -15,6 +15,7 @@ Performance wise, we wanted our software to provide a smooth and accurate experi
 * We initially started implementation by using Unity but the learning curve was really steep. Our initial attempt was unsuccessful.
 * After trying to develop on Unity, we switched to develop in Java.
 * Developing in Java was successful and was easy.
+* One interesting problem we ran into was a threading issue. Initially we developed our app on a single thread. As the application's size grew, the time it took to run the app was longer than the time it took for leap motion to update each frame. We then switched most of our logic over on to a different thread keeping only setting the AppState on the same thread as the main application.
 
 # Lessons learned
    * We initially thought Leap Motion's sensor technology was more advanced. As we started developing and testing with it, it performed much slower and inaccurate as we thought and it made our product's performance less than optimal.
