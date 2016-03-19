@@ -12,7 +12,9 @@ We managed to successfully implement the 2 core features, swipe to type and to t
 Performance wise, we wanted our software to provide a smooth and accurate experience to our users. However, based on our observation and data analysis from our experiments with our testers, the performance turned out to be way below our expectation. Although we are only targeting lightweight users (users who won't be using the keyboard to type full paragraphs), our experiments shows that light tasks such as typing a short sentence took much more effort to type than on a traditional on-screen keyboard. It took our uses an less than optimal 3:42 to type a simple sentence. Accuracy was also a problem as there were an average of 16% error rate despite the slow typing time.
 
 # Interesting technical and implementation issues
-
+* We initially started implementation by using Unity but the learning curve was really steep. Our initial attempt was unsuccessful.
+* After trying to develop on Unity, we switched to develop in Java.
+* Developing in Java was successful and was easy.
 
 # Lessons learned
    * We initially thought Leap Motion's sensor technology was more advanced. As we started developing and testing with it, it performed much slower and inaccurate as we thought and it made our product's performance less than optimal.
